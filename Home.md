@@ -1,1 +1,1 @@
-Welcome to the pape-rs wiki!
+A Latex template to PDF generation web service written in Rust.
