@@ -60,6 +60,8 @@ The `numprint` LaTeX package implements locale-aware number formatting, so you c
 \usepackage{numprint}
 ```
 
+Also make sure to properly set your language environment in the `\documentclass`.
+
 And in the body of the template:
 
 ```latex
