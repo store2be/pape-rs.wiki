@@ -1,5 +1,3 @@
-# LaTeX templates tips and tricks
-
 Since LaTeX has quirks, and Tera too, here are a few tips about common problems
 we encountered writing templates for Papers.
 
