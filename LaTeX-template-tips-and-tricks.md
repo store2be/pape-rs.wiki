@@ -41,7 +41,32 @@ total price & × & green & 33 \\
 ", to="\\ & & &")}}
 ```
 
+## LaTeX-Tera curly brackets conflicts
+
+It can be hard to put a variable with the `{{ name }}` syntax in Tera inside a LaTeX macro invocation (something like `\textbf{mytext}`). Here is the current solution:
+
+```latex
+\textbf{% raw %}{{% endraw %}{{user.email}}{% raw %}}{% endraw %}
+
+```
+
+Papers may provide a helper for this in the future.
+
 ## Formatting numbers
+
+The `numprint` LaTeX package implements locale-aware number formatting, so you can have the expected decimal and thousand separators.
+
+```latex
+\usepackage{numprint}
+```
+
+And in the body of the template:
+
+```latex
+\numprint{% raw %}{{% endraw %}{{space.size}}{% raw %}}{% endraw %}
+```
+
+If you can format the numbers before sending them to Papers, this is also a good idea.
 
 ## Formatting dates
 
